@@ -1,0 +1,53 @@
+{
+  "workflow_created": true,
+  "agents_created": 6,
+  "manager_agent": {
+    "name": "Content Strategy Orchestrator",
+    "agent_id": "697b5703c03792e039e5d526",
+    "type": "manager",
+    "provider": "OpenAI",
+    "model": "gpt-4.1"
+  },
+  "sub_agents": [
+    {
+      "name": "Audience & Persona Research Agent",
+      "agent_id": "697b564523e56dc88c201893",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "name": "Content Theme & Pillar Strategy Agent",
+      "agent_id": "697b566bc03792e039e5d4b8",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "name": "Channel & Format Planning Agent",
+      "agent_id": "697b568dc03792e039e5d4d6",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "name": "Editorial Calendar & Planning Agent",
+      "agent_id": "697b56b923e56dc88c2018eb",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "name": "Content Quality & Consistency Agent",
+      "agent_id": "697b56d7c03792e039e5d50e",
+      "type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5"
+    }
+  ],
+  "response_schemas_saved": 6,
+  "workflow_pattern": "manager-subagent",
+  "total_nodes": 8,
+  "total_edges": 11,
+  "status": "complete"
+}

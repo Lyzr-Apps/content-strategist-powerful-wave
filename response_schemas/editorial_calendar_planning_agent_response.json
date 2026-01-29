@@ -1,0 +1,294 @@
+{
+  "agent_name": "Editorial Calendar & Planning Agent",
+  "agent_id": "697b56b923e56dc88c2018eb",
+  "agent_purpose": "assistant",
+  "description": "Creates detailed editorial calendars with content schedules",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "editorial_calendar": [
+        {
+          "date": "string",
+          "week_number": "string",
+          "content_items": [
+            {
+              "title": "string",
+              "format": "string",
+              "channel": "string",
+              "pillar": "string",
+              "theme": "string",
+              "target_persona": "string",
+              "buyer_stage": "string",
+              "estimated_effort": "string",
+              "notes": "string"
+            }
+          ]
+        }
+      ],
+      "calendar_summary": {
+        "total_content_pieces": "number",
+        "date_range": "string",
+        "pillar_distribution": {
+          "Industry Insights": "number",
+          "Product Value": "number",
+          "Tips & How-Tos": "number",
+          "Expert Opinions": "number"
+        },
+        "channel_distribution": {
+          "Company Website": "number",
+          "Email Newsletter": "number",
+          "Instagram": "number",
+          "LinkedIn": "number"
+        },
+        "format_distribution": {
+          "Blog Post": "number",
+          "Case Study": "number",
+          "Short Video": "number",
+          "Live Webinar": "number"
+        }
+      },
+      "balance_analysis": {
+        "themes_coverage": "string",
+        "channel_balance": "string",
+        "format_variety": "string",
+        "repetition_check": "string"
+      },
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "editorial_calendar": [
+        {
+          "date": "2024-07-01",
+          "week_number": "27",
+          "content_items": [
+            {
+              "title": "2024 Digital Marketing Trends Overview",
+              "format": "Blog Post",
+              "channel": "Company Website",
+              "pillar": "Industry Insights",
+              "theme": "Trends",
+              "target_persona": "Marketing Managers",
+              "buyer_stage": "awareness",
+              "estimated_effort": "medium",
+              "notes": "Introductory piece to kick off the month."
+            }
+          ]
+        },
+        {
+          "date": "2024-07-03",
+          "week_number": "27",
+          "content_items": [
+            {
+              "title": "How Our Solution Improves ROI: Customer Success Story",
+              "format": "Case Study",
+              "channel": "Email Newsletter",
+              "pillar": "Product Value",
+              "theme": "ROI",
+              "target_persona": "Business Owners",
+              "buyer_stage": "decision",
+              "estimated_effort": "high",
+              "notes": "Feature quantifiable client outcomes."
+            }
+          ]
+        },
+        {
+          "date": "2024-07-08",
+          "week_number": "28",
+          "content_items": [
+            {
+              "title": "Social Media Hacks: 5 Tips for Fast Growth",
+              "format": "Short Video",
+              "channel": "Instagram",
+              "pillar": "Tips & How-Tos",
+              "theme": "Growth",
+              "target_persona": "Small Business Owners",
+              "buyer_stage": "consideration",
+              "estimated_effort": "low",
+              "notes": "Use trending audio for added reach."
+            }
+          ]
+        },
+        {
+          "date": "2024-07-10",
+          "week_number": "28",
+          "content_items": [
+            {
+              "title": "Ask the Expert: SEO Q&A Session",
+              "format": "Live Webinar",
+              "channel": "LinkedIn",
+              "pillar": "Expert Opinions",
+              "theme": "SEO",
+              "target_persona": "Marketing Specialists",
+              "buyer_stage": "awareness",
+              "estimated_effort": "high",
+              "notes": "Interactive session; gather questions in advance."
+            }
+          ]
+        }
+      ],
+      "calendar_summary": {
+        "total_content_pieces": 4,
+        "date_range": "2024-07-01 to 2024-07-10",
+        "pillar_distribution": {
+          "Industry Insights": 1,
+          "Product Value": 1,
+          "Tips & How-Tos": 1,
+          "Expert Opinions": 1
+        },
+        "channel_distribution": {
+          "Company Website": 1,
+          "Email Newsletter": 1,
+          "Instagram": 1,
+          "LinkedIn": 1
+        },
+        "format_distribution": {
+          "Blog Post": 1,
+          "Case Study": 1,
+          "Short Video": 1,
+          "Live Webinar": 1
+        }
+      },
+      "balance_analysis": {
+        "themes_coverage": "Four unique themes (Trends, ROI, Growth, SEO) are covered, giving balanced topical coverage.",
+        "channel_balance": "Each content item uses a different distribution channel, maximizing reach and minimizing overlap.",
+        "format_variety": "Diverse formats are used: blog post, case study, short video, and live webinar.",
+        "repetition_check": "No titles, themes, or formats are repeated within the time period."
+      },
+      "recommendations": [
+        "Continue rotating channels and formats to broaden audience engagement.",
+        "Introduce a podcast or infographic in the next period for added diversity.",
+        "Align future themes with upcoming industry events or seasonal interests.",
+        "Monitor content performance to adjust future pillar emphasis."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Editorial Calendar & Planning Agent",
+      "timestamp": "2024-06-14T10:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-29T13:02:23.857369",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "editorial_calendar": [
+        {
+          "date": "2024-07-01",
+          "week_number": "27",
+          "content_items": [
+            {
+              "title": "2024 Digital Marketing Trends Overview",
+              "format": "Blog Post",
+              "channel": "Company Website",
+              "pillar": "Industry Insights",
+              "theme": "Trends",
+              "target_persona": "Marketing Managers",
+              "buyer_stage": "awareness",
+              "estimated_effort": "medium",
+              "notes": "Introductory piece to kick off the month."
+            }
+          ]
+        },
+        {
+          "date": "2024-07-03",
+          "week_number": "27",
+          "content_items": [
+            {
+              "title": "How Our Solution Improves ROI: Customer Success Story",
+              "format": "Case Study",
+              "channel": "Email Newsletter",
+              "pillar": "Product Value",
+              "theme": "ROI",
+              "target_persona": "Business Owners",
+              "buyer_stage": "decision",
+              "estimated_effort": "high",
+              "notes": "Feature quantifiable client outcomes."
+            }
+          ]
+        },
+        {
+          "date": "2024-07-08",
+          "week_number": "28",
+          "content_items": [
+            {
+              "title": "Social Media Hacks: 5 Tips for Fast Growth",
+              "format": "Short Video",
+              "channel": "Instagram",
+              "pillar": "Tips & How-Tos",
+              "theme": "Growth",
+              "target_persona": "Small Business Owners",
+              "buyer_stage": "consideration",
+              "estimated_effort": "low",
+              "notes": "Use trending audio for added reach."
+            }
+          ]
+        },
+        {
+          "date": "2024-07-10",
+          "week_number": "28",
+          "content_items": [
+            {
+              "title": "Ask the Expert: SEO Q&A Session",
+              "format": "Live Webinar",
+              "channel": "LinkedIn",
+              "pillar": "Expert Opinions",
+              "theme": "SEO",
+              "target_persona": "Marketing Specialists",
+              "buyer_stage": "awareness",
+              "estimated_effort": "high",
+              "notes": "Interactive session; gather questions in advance."
+            }
+          ]
+        }
+      ],
+      "calendar_summary": {
+        "total_content_pieces": 4,
+        "date_range": "2024-07-01 to 2024-07-10",
+        "pillar_distribution": {
+          "Industry Insights": 1,
+          "Product Value": 1,
+          "Tips & How-Tos": 1,
+          "Expert Opinions": 1
+        },
+        "channel_distribution": {
+          "Company Website": 1,
+          "Email Newsletter": 1,
+          "Instagram": 1,
+          "LinkedIn": 1
+        },
+        "format_distribution": {
+          "Blog Post": 1,
+          "Case Study": 1,
+          "Short Video": 1,
+          "Live Webinar": 1
+        }
+      },
+      "balance_analysis": {
+        "themes_coverage": "Four unique themes (Trends, ROI, Growth, SEO) are covered, giving balanced topical coverage.",
+        "channel_balance": "Each content item uses a different distribution channel, maximizing reach and minimizing overlap.",
+        "format_variety": "Diverse formats are used: blog post, case study, short video, and live webinar.",
+        "repetition_check": "No titles, themes, or formats are repeated within the time period."
+      },
+      "recommendations": [
+        "Continue rotating channels and formats to broaden audience engagement.",
+        "Introduce a podcast or infographic in the next period for added diversity.",
+        "Align future themes with upcoming industry events or seasonal interests.",
+        "Monitor content performance to adjust future pillar emphasis."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Editorial Calendar & Planning Agent",
+      "timestamp": "2024-06-14T10:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "agent_name": "Audience & Persona Research Agent",
+  "agent_id": "697b564523e56dc88c201893",
+  "agent_purpose": "assistant",
+  "description": "Analyzes target audiences and creates detailed persona profiles",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "personas": [
+        {
+          "name": "string",
+          "role": "string",
+          "goals": [
+            "string"
+          ],
+          "pain_points": [
+            "string"
+          ],
+          "content_preferences": {
+            "formats": [
+              "string"
+            ],
+            "channels": [
+              "string"
+            ],
+            "tone": "string"
+          },
+          "buyer_journey_stage": "string"
+        }
+      ],
+      "audience_insights": {
+        "primary_audience": "string",
+        "secondary_audiences": [
+          "string"
+        ],
+        "key_demographics": "string",
+        "behavioral_patterns": [
+          "string"
+        ]
+      },
+      "content_needs_by_stage": {
+        "awareness": [
+          "string"
+        ],
+        "consideration": [
+          "string"
+        ],
+        "decision": [
+          "string"
+        ]
+      },
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "personas": [
+        {
+          "name": "Sarah Johnson",
+          "role": "Marketing Manager",
+          "goals": [
+            "Increase brand awareness",
+            "Generate qualified leads",
+            "Improve campaign ROI"
+          ],
+          "pain_points": [
+            "Limited budget and resources",
+            "Difficulty in targeting the right audience",
+            "Proving ROI to leadership"
+          ],
+          "content_preferences": {
+            "formats": [
+              "Blog articles",
+              "Infographics",
+              "Webinars"
+            ],
+            "channels": [
+              "LinkedIn",
+              "Email newsletters",
+              "Industry blogs"
+            ],
+            "tone": "Professional yet approachable"
+          },
+          "buyer_journey_stage": "awareness"
+        },
+        {
+          "name": "David Lee",
+          "role": "IT Director",
+          "goals": [
+            "Implement scalable solutions",
+            "Streamline IT operations",
+            "Ensure data security"
+          ],
+          "pain_points": [
+            "Complex integration with existing systems",
+            "Long vendor selection processes",
+            "Concerns over solution reliability"
+          ],
+          "content_preferences": {
+            "formats": [
+              "Case studies",
+              "Product comparison guides",
+              "Technical whitepapers"
+            ],
+            "channels": [
+              "Company website",
+              "Tech forums",
+              "Webinars"
+            ],
+            "tone": "Technical and informative"
+          },
+          "buyer_journey_stage": "consideration"
+        },
+        {
+          "name": "Maria Gomez",
+          "role": "Small Business Owner",
+          "goals": [
+            "Find cost-effective tools",
+            "Grow business efficiency",
+            "Provide better customer experiences"
+          ],
+          "pain_points": [
+            "Time constraints",
+            "Overwhelmed by options",
+            "Limited technical expertise"
+          ],
+          "content_preferences": {
+            "formats": [
+              "Video tutorials",
+              "Customer testimonials",
+              "How-to guides"
+            ],
+            "channels": [
+              "YouTube",
+              "Facebook",
+              "Business blogs"
+            ],
+            "tone": "Friendly and supportive"
+          },
+          "buyer_journey_stage": "decision"
+        }
+      ],
+      "audience_insights": {
+        "primary_audience": "Mid-level business professionals seeking practical solutions",
+        "secondary_audiences": [
+          "Senior executives approving budgets",
+          "Technical specialists advising decision makers"
+        ],
+        "key_demographics": "Ages 28-50, working in mid-sized organizations, primarily located in North America and Europe",
+        "behavioral_patterns": [
+          "Research online before contacting sales",
+          "Value peer reviews and testimonials",
+          "Prefer non-intrusive, value-driven content"
+        ]
+      },
+      "content_needs_by_stage": {
+        "awareness": [
+          "Educational blog posts",
+          "Industry trends reports",
+          "Infographics outlining key challenges"
+        ],
+        "consideration": [
+          "Case studies highlighting solutions",
+          "Product comparison sheets",
+          "In-depth webinars"
+        ],
+        "decision": [
+          "Customer testimonials",
+          "Free trials or demos",
+          "Clear pricing and ROI calculators"
+        ]
+      },
+      "recommendations": [
+        "Develop targeted educational content for each persona at their respective buyer journey stage.",
+        "Leverage multiple channels to reach primary and secondary audiences where they prefer to consume content.",
+        "Showcase case studies and real customer stories to build credibility and trust, especially during consideration and decision stages."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Audience & Persona Research Agent",
+      "timestamp": "2024-06-09T09:44:25Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-29T13:01:39.865069",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "personas": [
+        {
+          "name": "Sarah Johnson",
+          "role": "Marketing Manager",
+          "goals": [
+            "Increase brand awareness",
+            "Generate qualified leads",
+            "Improve campaign ROI"
+          ],
+          "pain_points": [
+            "Limited budget and resources",
+            "Difficulty in targeting the right audience",
+            "Proving ROI to leadership"
+          ],
+          "content_preferences": {
+            "formats": [
+              "Blog articles",
+              "Infographics",
+              "Webinars"
+            ],
+            "channels": [
+              "LinkedIn",
+              "Email newsletters",
+              "Industry blogs"
+            ],
+            "tone": "Professional yet approachable"
+          },
+          "buyer_journey_stage": "awareness"
+        },
+        {
+          "name": "David Lee",
+          "role": "IT Director",
+          "goals": [
+            "Implement scalable solutions",
+            "Streamline IT operations",
+            "Ensure data security"
+          ],
+          "pain_points": [
+            "Complex integration with existing systems",
+            "Long vendor selection processes",
+            "Concerns over solution reliability"
+          ],
+          "content_preferences": {
+            "formats": [
+              "Case studies",
+              "Product comparison guides",
+              "Technical whitepapers"
+            ],
+            "channels": [
+              "Company website",
+              "Tech forums",
+              "Webinars"
+            ],
+            "tone": "Technical and informative"
+          },
+          "buyer_journey_stage": "consideration"
+        },
+        {
+          "name": "Maria Gomez",
+          "role": "Small Business Owner",
+          "goals": [
+            "Find cost-effective tools",
+            "Grow business efficiency",
+            "Provide better customer experiences"
+          ],
+          "pain_points": [
+            "Time constraints",
+            "Overwhelmed by options",
+            "Limited technical expertise"
+          ],
+          "content_preferences": {
+            "formats": [
+              "Video tutorials",
+              "Customer testimonials",
+              "How-to guides"
+            ],
+            "channels": [
+              "YouTube",
+              "Facebook",
+              "Business blogs"
+            ],
+            "tone": "Friendly and supportive"
+          },
+          "buyer_journey_stage": "decision"
+        }
+      ],
+      "audience_insights": {
+        "primary_audience": "Mid-level business professionals seeking practical solutions",
+        "secondary_audiences": [
+          "Senior executives approving budgets",
+          "Technical specialists advising decision makers"
+        ],
+        "key_demographics": "Ages 28-50, working in mid-sized organizations, primarily located in North America and Europe",
+        "behavioral_patterns": [
+          "Research online before contacting sales",
+          "Value peer reviews and testimonials",
+          "Prefer non-intrusive, value-driven content"
+        ]
+      },
+      "content_needs_by_stage": {
+        "awareness": [
+          "Educational blog posts",
+          "Industry trends reports",
+          "Infographics outlining key challenges"
+        ],
+        "consideration": [
+          "Case studies highlighting solutions",
+          "Product comparison sheets",
+          "In-depth webinars"
+        ],
+        "decision": [
+          "Customer testimonials",
+          "Free trials or demos",
+          "Clear pricing and ROI calculators"
+        ]
+      },
+      "recommendations": [
+        "Develop targeted educational content for each persona at their respective buyer journey stage.",
+        "Leverage multiple channels to reach primary and secondary audiences where they prefer to consume content.",
+        "Showcase case studies and real customer stories to build credibility and trust, especially during consideration and decision stages."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Audience & Persona Research Agent",
+      "timestamp": "2024-06-09T09:44:25Z"
+    }
+  }
+}

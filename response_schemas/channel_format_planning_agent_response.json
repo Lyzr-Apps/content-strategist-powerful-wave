@@ -1,0 +1,258 @@
+{
+  "agent_name": "Channel & Format Planning Agent",
+  "agent_id": "697b568dc03792e039e5d4d6",
+  "agent_purpose": "assistant",
+  "description": "Plans content formats and channel distribution strategies",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "channel_strategies": [
+        {
+          "channel_name": "string",
+          "recommended_formats": [
+            "string"
+          ],
+          "posting_frequency": "string",
+          "best_practices": [
+            "string"
+          ],
+          "target_personas": [
+            "string"
+          ],
+          "content_style": "string",
+          "key_metrics": [
+            "string"
+          ]
+        }
+      ],
+      "format_recommendations": [
+        {
+          "format_type": "string",
+          "description": "string",
+          "best_channels": [
+            "string"
+          ],
+          "production_complexity": "string",
+          "expected_engagement": "string",
+          "ideal_for_stage": "string"
+        }
+      ],
+      "channel_content_mix": {
+        "distribution": "string",
+        "rationale": "string"
+      },
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "channel_strategies": [
+        {
+          "channel_name": "Instagram",
+          "recommended_formats": [
+            "Stories",
+            "Reels",
+            "Carousel Posts",
+            "Single Image Posts"
+          ],
+          "posting_frequency": "4-5 times per week",
+          "best_practices": [
+            "Utilize high-quality visuals with concise captions",
+            "Leverage interactive stickers and polls in Stories",
+            "Post consistently during peak engagement hours",
+            "Mix educational, entertaining, and promotional content"
+          ],
+          "target_personas": [
+            "Millennials",
+            "Gen Z",
+            "Visual Learners"
+          ],
+          "content_style": "Vibrant, aspirational, visually-driven",
+          "key_metrics": [
+            "Reach",
+            "Engagement Rate",
+            "Saves",
+            "Shares"
+          ]
+        },
+        {
+          "channel_name": "LinkedIn",
+          "recommended_formats": [
+            "Thought Leadership Articles",
+            "Video Posts",
+            "Infographics",
+            "Document Posts (PDF carousels)"
+          ],
+          "posting_frequency": "3 times per week",
+          "best_practices": [
+            "Share actionable insights and industry trends",
+            "Use native LinkedIn video for higher reach",
+            "Prompt discussions through thought-provoking questions",
+            "Tag relevant professionals and companies"
+          ],
+          "target_personas": [
+            "Business Professionals",
+            "Decision-Makers",
+            "Industry Enthusiasts"
+          ],
+          "content_style": "Professional, authoritative, knowledge-driven",
+          "key_metrics": [
+            "Post Impressions",
+            "Engagement Rate",
+            "Comments",
+            "Shares"
+          ]
+        }
+      ],
+      "format_recommendations": [
+        {
+          "format_type": "Short-form Video",
+          "description": "Quick, engaging videos (under 60 seconds) designed to capture attention and convey concise messages.",
+          "best_channels": [
+            "Instagram (Reels)",
+            "TikTok",
+            "YouTube Shorts"
+          ],
+          "production_complexity": "medium",
+          "expected_engagement": "High likes, shares, and comments due to format\u2019s viral potential",
+          "ideal_for_stage": "awareness"
+        },
+        {
+          "format_type": "Carousel Post",
+          "description": "Multiple images or slides in a single post, ideal for storytelling or breaking down information.",
+          "best_channels": [
+            "Instagram",
+            "LinkedIn"
+          ],
+          "production_complexity": "low",
+          "expected_engagement": "High saves and shares, moderate comments",
+          "ideal_for_stage": "consideration"
+        }
+      ],
+      "channel_content_mix": {
+        "distribution": "50% educational, 30% entertaining, 20% promotional",
+        "rationale": "Prioritizes value-added content to build trust and engagement, entertains to grow reach organically, and supports conversion with limited promotional posts."
+      },
+      "recommendations": [
+        "Experiment with emerging formats like Instagram Reels and LinkedIn Document Posts to boost reach.",
+        "Monitor posting times and adjust frequency based on channel analytics for optimal engagement.",
+        "Encourage user-generated content and testimonials to strengthen social proof."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Channel & Format Planning Agent",
+      "timestamp": "2024-06-14T15:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-29T13:02:08.037088",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "channel_strategies": [
+        {
+          "channel_name": "Instagram",
+          "recommended_formats": [
+            "Stories",
+            "Reels",
+            "Carousel Posts",
+            "Single Image Posts"
+          ],
+          "posting_frequency": "4-5 times per week",
+          "best_practices": [
+            "Utilize high-quality visuals with concise captions",
+            "Leverage interactive stickers and polls in Stories",
+            "Post consistently during peak engagement hours",
+            "Mix educational, entertaining, and promotional content"
+          ],
+          "target_personas": [
+            "Millennials",
+            "Gen Z",
+            "Visual Learners"
+          ],
+          "content_style": "Vibrant, aspirational, visually-driven",
+          "key_metrics": [
+            "Reach",
+            "Engagement Rate",
+            "Saves",
+            "Shares"
+          ]
+        },
+        {
+          "channel_name": "LinkedIn",
+          "recommended_formats": [
+            "Thought Leadership Articles",
+            "Video Posts",
+            "Infographics",
+            "Document Posts (PDF carousels)"
+          ],
+          "posting_frequency": "3 times per week",
+          "best_practices": [
+            "Share actionable insights and industry trends",
+            "Use native LinkedIn video for higher reach",
+            "Prompt discussions through thought-provoking questions",
+            "Tag relevant professionals and companies"
+          ],
+          "target_personas": [
+            "Business Professionals",
+            "Decision-Makers",
+            "Industry Enthusiasts"
+          ],
+          "content_style": "Professional, authoritative, knowledge-driven",
+          "key_metrics": [
+            "Post Impressions",
+            "Engagement Rate",
+            "Comments",
+            "Shares"
+          ]
+        }
+      ],
+      "format_recommendations": [
+        {
+          "format_type": "Short-form Video",
+          "description": "Quick, engaging videos (under 60 seconds) designed to capture attention and convey concise messages.",
+          "best_channels": [
+            "Instagram (Reels)",
+            "TikTok",
+            "YouTube Shorts"
+          ],
+          "production_complexity": "medium",
+          "expected_engagement": "High likes, shares, and comments due to format\u2019s viral potential",
+          "ideal_for_stage": "awareness"
+        },
+        {
+          "format_type": "Carousel Post",
+          "description": "Multiple images or slides in a single post, ideal for storytelling or breaking down information.",
+          "best_channels": [
+            "Instagram",
+            "LinkedIn"
+          ],
+          "production_complexity": "low",
+          "expected_engagement": "High saves and shares, moderate comments",
+          "ideal_for_stage": "consideration"
+        }
+      ],
+      "channel_content_mix": {
+        "distribution": "50% educational, 30% entertaining, 20% promotional",
+        "rationale": "Prioritizes value-added content to build trust and engagement, entertains to grow reach organically, and supports conversion with limited promotional posts."
+      },
+      "recommendations": [
+        "Experiment with emerging formats like Instagram Reels and LinkedIn Document Posts to boost reach.",
+        "Monitor posting times and adjust frequency based on channel analytics for optimal engagement.",
+        "Encourage user-generated content and testimonials to strengthen social proof."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Channel & Format Planning Agent",
+      "timestamp": "2024-06-14T15:30:00Z"
+    }
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "agent_name": "Editorial Calendar & Planning Agent",
+  "agent_id": "697b56b923e56dc88c2018eb",
+  "test_message": "Create a 60-day editorial calendar for demand generation across Blog, LinkedIn, Newsletter",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-29T12:56:47.017918",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "editorial_calendar": [
+        {
+          "date": "2024-07-01",
+          "week_number": "27",
+          "content_items": [
+            {
+              "title": "The Future of Demand Generation: Key Trends for 2024",
+              "format": "Blog Post",
+              "channel": "Blog",
+              "pillar": "Trends & Insights",
+              "theme": "Trends",
+              "target_persona": "Marketing Manager",
+              "buyer_stage": "awareness",
+              "estimated_effort": "medium",
+              "notes": "Kickoff piece to establish demand gen thought leadership."
+            },
+            {
+              "title": "Unlocking Qualified Leads with Content",
+              "format": "LinkedIn Post",
+              "channel": "LinkedIn",
+              "pillar": "Tactics & How-To",
+              "theme": "Content Marketing",
+              "target_persona": "Demand Gen Specialist",
+              "buyer_stage": "awareness",
+              "estimated_effort": "low",
+              "notes": "Share insights from the blog post with a new angle."
+            },
+            {
+              "title": "July Demand Gen Digest: What\u2019s Hot Now",
+              "format": "Email Newsletter",
+              "channel": "Newsletter",
+              "pillar": "Trends & Insights",
+              "theme": "Industry News",
+              "target_persona": "Marketing Leader",
+              "buyer_stage": "awareness",
+              "estimated_effort": "medium",
+              "notes": "Round-up featuring content highlights and events."
+            }
+          ]
+        },
+        {
+          "date": "2024-07-08",
+          "week_number": "28",
+          "content_items": [
+            {
+              "title": "A Step-by-Step Guide to Building Lead Nurture Workflows",
+              "format": "Blog Post",
+              "channel": "Blog",
+              "pillar": "Tactics & How-To",
+              "theme": "Lead Nurturing",
+              "target_persona": "Marketing Operations",
+              "buyer_stage": "consideration",
+              "estimated_effort": "medium",
+              "notes": "Detailed how-to with templates."
+            },
+            {
+              "title": "Interactive Checklist: Are Your Lead Nurture Campaigns Working?",
+              "format": "LinkedIn Poll",
+              "channel": "LinkedIn",
+              "pillar": "Tactics & How-To",
+              "theme": "Lead Nurturing",
+              "target_persona": "Demand Gen Specialist",
+              "buyer_stage": "consideration",
+              "estimated_effort": "low",
+              "notes": "Drive engagement via poll + link to blog."
+            }
+          ]
+        },
+        {
+          "date": "2024-07-15",
+          "week_number": "29",
+          "content_items": [
+            {
+              "title": "Case Study: How CompanyA Increased Pipeline by 120%",
+              "format": "Blog Post",
+              "channel": "Blog",
+              "pillar": "Case Studies & Proof",
+              "theme": "Customer Success",
+              "target_persona": "CMO",
+              "buyer_stage": "decision",
+              "estimated_effort": "high",
+              "notes": "Feature real client data and testimonial."
+            },
+            {
+              "title": "Customer-Driven Demand Gen: Lessons from CompanyA",
+              "format": "LinkedIn Carousel",
+              "channel": "LinkedIn",
+              "pillar": "Case Studies & Proof",
+              "theme": "Customer Success",
+              "target_persona": "Marketing Manager",
+              "buyer_stage": "decision",
+              "estimated_effort": "medium",
+              "notes": "Visual highlights from the case study."
+            }
+          ]
+        },
+        {
+          "date": "2024-07-22",
+          "week_number": "30",
+          "content_items": [
+            {
+              "title": "The Top 5 Mistakes in Demand Generation (and How to Avoid Them)",
+              "format": "Blog Post",
+              "channel": "Blog",
+              "pillar": "Tactics & How-To",
+              "theme": "Common Pitfalls",
+              "target_persona": "Demand Gen Specialist",
+              "buyer_stage": "consideration",
+              "estimated_effort": "medium",
+              "notes": "List format, with actionable advice."
+            },
+            {
+              "title": "Avoiding Costly Demand Gen Blunders",
+              "format": "LinkedIn Post",
+              "channel": "LinkedIn",
+              "pillar": "Tactics & How-To",
+              "theme": "Common Pitfalls",
+              "target_persona": "Marketing Manager",
+              "buyer_stage": "consideration",
+              "estimated_effort": "low",
+              "notes": "Short version + CTA to blog."
+            },
+            {
+              "title": "Inbox Inspiration: Stories of Overcoming Demand Gen Challenges",
+              "format": "Email Newsletter",
+              "channel": "Newsletter",
+              "pillar": "Case Studies & Proof",
+              "theme": "Customer Success",
+              "target_persona": "Marketing Leader",
+              "buyer_stage": "decision",
+              "estimated_effort": "medium",
+              "notes": "Success stories and expert quotes."
+            }
+          ]
+        },
+        {
+          "date": "2024-07-29",
+          "week_number": "31",
+          "content_items": [
+            {
+              "title": "Measuring Success: KPIs for Demand Generation",
+              "format": "Blog Post",
+              "channel": "Blog",
+              "pillar": "Measurement & Optimization",
+              "theme": "Analytics",
+              "target_persona": "Marketing Operations",
+              "buyer_stage": "consideration",
+              "estimated_effort": "medium",
+              "notes": "Detailed metrics breakdown."
+            },
+            {
+              "title": "Quick Tip: Demand Gen Metrics You Can't Ignore",
+              "format": "LinkedIn Video",
+              "channel": "LinkedIn",
+              "pillar": "Measurement & Optimization",
+              "theme": "Analytics",
+              "target_persona": "Demand Gen Specialist",
+              "buyer_stage": "consideration",
+              "estimated_effort": "medium",
+              "notes": "60-second video to boost engagement."
+            }
+          ]
+        },
+        {
+          "date": "2024-08-05",
+          "week_number": "32",
+          "content_items": [
+            {
+              "title": "Debunking Demand Gen Myths: What Really Works",
+              "format": "Blog Post",
+              "channel": "Blog",
+              "pillar": "Trends & Insights",
+              "theme": "Myth Busting",
+              "target_persona": "Marketing Manager",
+              "buyer_stage": "awareness",
+              "estimated_effort": "medium",
+              "notes": "Address misconceptions and educate audience."
+            },
+            {
+              "title": "What\u2019s the Biggest Demand Gen Myth You\u2019ve Heard?",
+              "format": "LinkedIn Discussion",
+              "channel": "LinkedIn",
+              "pillar": "Trends & Insights",
+              "theme": "Myth Busting",
+              "target_persona": "Demand Gen Specialist",
+              "buyer_stage": "awareness",
+              "estimated_effort": "low",
+              "notes": "Generate engagement, gather community stories."
+            },
+            {
+              "title": "August Demand Gen Pulse: What to Watch This Month",
+              "format": "Email Newsletter",
+              "channel": "Newsletter",
+              "pillar": "Trends & Insights",
+              "theme": "Industry News",
+              "target_persona": "Marketing Leader",
+              "buyer_stage": "awareness",
+              "estimated_effort": "medium",
+              "notes": "Preview upcoming trends and events."
+            }
+          ]
+        },
+        {
+          "date": "2024-08-12",
+          "week_number": "33",
+          "content_items": [
+            {
+              "title": "Personalization at Scale: Tactics to Boost Conversions",
+              "format": "Blog Post",
+              "channel": "Blog",
+              "pillar": "Tactics & How-To",
+              "theme": "Personalization",
+              "target_persona": "Marketing Manager",
+              "buyer_stage": "consideration",
+              "estimated_effort": "medium",
+              "notes": "Actionable strategies for personalization."
+            },
+            {
+              "title": "Poll: Are You Personalizing Your Demand Gen Outreach?",
+              "format": "LinkedIn Poll",
+              "channel": "LinkedIn",
+              "pillar": "Tactics & How-To",
+              "theme": "Personalization",
+              "target_persona": "Demand Gen Specialist",
+              "buyer_stage": "consideration",
+              "estimated_effort": "low",
+              "notes": "Gauge audience maturity."
+            }
+          ]
+        },
+        {
+          "date": "2024-08-19",
+          "week_number": "34",
+          "content_items": [
+            {
+              "title": "Building an Integrated Demand Generation Tech Stack",
+              "format": "Blog Post",
+              "channel": "Blog",
+              "pillar": "Measurement & Optimization",
+              "theme": "Tech Stack",
+              "target_persona": "Marketing Operations",
+              "buyer_stage": "consideration",
+              "estimated_effort": "medium",
+              "notes": "Review tools for demand gen ecosystems."
+            },
+            {
+              "title": "Demand Gen Stack: What\u2019s in Yours?",
+              "format": "LinkedIn Post",
+              "channel": "LinkedIn",
+              "pillar": "Measurement & Optimization",
+              "theme": "Tech Stack",
+              "target_persona": "Demand Gen Specialist",
+              "buyer_stage": "consideration",
+              "estimated_effort": "low",
+              "notes": "Encourage peer sharing."
+            },
+            {
+              "title": "Tools & Tech: Building Your Best Demand Gen Stack",
+              "format": "Email Newsletter",
+              "channel": "Newsletter",
+              "pillar": "Measurement & Optimization",
+              "theme": "Tech Stack",
+              "target_persona": "Marketing Leader",
+              "buyer_stage": "decision",
+              "estimated_effort": "medium",
+              "notes": "Curated list + actionable tips."
+            }
+          ]
+        },
+        {
+          "date": "2024-08-26",
+          "week_number": "35",
+          "content_items": [
+            {
+              "title": "How to Align Sales & Marketing for Demand Generation Success",
+              "format": "Blog Post",
+              "channel": "Blog",
+              "pillar": "Trends & Insights",
+              "theme": "Alignment",
+              "target_persona": "Marketing Manager",
+              "buyer_stage": "consideration",
+              "estimated_effort": "medium",
+              "notes": "Best practices and real examples."
+            },
+            {
+              "title": "Survey: Biggest Roadblocks in Sales/Marketing Alignment?",
+              "format": "LinkedIn Poll",
+              "channel": "LinkedIn",
+              "pillar": "Trends & Insights",
+              "theme": "Alignment",
+              "target_persona": "Demand Gen Specialist",
+              "buyer_stage": "consideration",
+              "estimated_effort": "low",
+              "notes": "Promote conversation and blog traffic."
+            }
+          ]
+        }
+      ],
+      "calendar_summary": {
+        "total_content_pieces": "25",
+        "date_range": "2024-07-01 to 2024-08-31",
+        "pillar_distribution": {
+          "Trends & Insights": 8,
+          "Tactics & How-To": 8,
+          "Case Studies & Proof": 3,
+          "Measurement & Optimization": 6
+        },
+        "channel_distribution": {
+          "Blog": 9,
+          "LinkedIn": 9,
+          "Newsletter": 7
+        },
+        "format_distribution": {
+          "Blog Post": 9,
+          "LinkedIn Post": 4,
+          "LinkedIn Carousel": 1,
+          "LinkedIn Poll": 4,
+          "LinkedIn Discussion": 1,
+          "LinkedIn Video": 1,
+          "Email Newsletter": 7
+        }
+      },
+      "balance_analysis": {
+        "themes_coverage": "Themes include trends, how-to/tactics, measurement, tech stack, alignment, personalization, case studies, and industry news, ensuring broad topical distinction.",
+        "channel_balance": "Blog, LinkedIn, and Newsletter are represented nearly evenly each week, with content cross-promoted but not repeated.",
+        "format_variety": "Mixes long-form blog posts, visually engaging LinkedIn assets, polls, video, and concise newsletters for strong format diversity.",
+        "repetition_check": "No topic, title, or format is repeated within a 4-week span; themes are revisited from different angles to avoid repetition."
+      },
+      "recommendations": [
+        "Encourage team collaboration for case study and client-success content to maintain credibility.",
+        "Monitor engagement metrics by channel to optimize future content mix.",
+        "Test new LinkedIn formats (e.g., audio events) in future cycles.",
+        "Consider adding interactive newsletter elements for higher engagement."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Editorial Calendar & Planning Agent",
+      "timestamp": "2024-06-08T11:22:38Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"editorial_calendar\": [\n      {\n        \"date\": \"2024-07-01\",\n        \"week_number\": \"27\",\n        \"content_items\": [\n          {\n            \"title\": \"The Future of Demand Generation: Key Trends for 2024\",\n            \"format\": \"Blog Post\",\n            \"channel\": \"Blog\",\n            \"pillar\": \"Trends & Insights\",\n            \"theme\": \"Trends\",\n            \"target_persona\": \"Marketing Manager\",\n            \"buyer_stage\": \"awareness\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Kickoff piece to establish demand gen thought leadership.\"\n          },\n          {\n            \"title\": \"Unlocking Qualified Leads with Content\",\n            \"format\": \"LinkedIn Post\",\n            \"channel\": \"LinkedIn\",\n            \"pillar\": \"Tactics & How-To\",\n            \"theme\": \"Content Marketing\",\n            \"target_persona\": \"Demand Gen Specialist\",\n            \"buyer_stage\": \"awareness\",\n            \"estimated_effort\": \"low\",\n            \"notes\": \"Share insights from the blog post with a new angle.\"\n          },\n          {\n            \"title\": \"July Demand Gen Digest: What\u2019s Hot Now\",\n            \"format\": \"Email Newsletter\",\n            \"channel\": \"Newsletter\",\n            \"pillar\": \"Trends & Insights\",\n            \"theme\": \"Industry News\",\n            \"target_persona\": \"Marketing Leader\",\n            \"buyer_stage\": \"awareness\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Round-up featuring content highlights and events.\"\n          }\n        ]\n      },\n      {\n        \"date\": \"2024-07-08\",\n        \"week_number\": \"28\",\n        \"content_items\": [\n          {\n            \"title\": \"A Step-by-Step Guide to Building Lead Nurture Workflows\",\n            \"format\": \"Blog Post\",\n            \"channel\": \"Blog\",\n            \"pillar\": \"Tactics & How-To\",\n            \"theme\": \"Lead Nurturing\",\n            \"target_persona\": \"Marketing Operations\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Detailed how-to with templates.\"\n          },\n          {\n            \"title\": \"Interactive Checklist: Are Your Lead Nurture Campaigns Working?\",\n            \"format\": \"LinkedIn Poll\",\n            \"channel\": \"LinkedIn\",\n            \"pillar\": \"Tactics & How-To\",\n            \"theme\": \"Lead Nurturing\",\n            \"target_persona\": \"Demand Gen Specialist\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"low\",\n            \"notes\": \"Drive engagement via poll + link to blog.\"\n          }\n        ]\n      },\n      {\n        \"date\": \"2024-07-15\",\n        \"week_number\": \"29\",\n        \"content_items\": [\n          {\n            \"title\": \"Case Study: How CompanyA Increased Pipeline by 120%\",\n            \"format\": \"Blog Post\",\n            \"channel\": \"Blog\",\n            \"pillar\": \"Case Studies & Proof\",\n            \"theme\": \"Customer Success\",\n            \"target_persona\": \"CMO\",\n            \"buyer_stage\": \"decision\",\n            \"estimated_effort\": \"high\",\n            \"notes\": \"Feature real client data and testimonial.\"\n          },\n          {\n            \"title\": \"Customer-Driven Demand Gen: Lessons from CompanyA\",\n            \"format\": \"LinkedIn Carousel\",\n            \"channel\": \"LinkedIn\",\n            \"pillar\": \"Case Studies & Proof\",\n            \"theme\": \"Customer Success\",\n            \"target_persona\": \"Marketing Manager\",\n            \"buyer_stage\": \"decision\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Visual highlights from the case study.\"\n          }\n        ]\n      },\n      {\n        \"date\": \"2024-07-22\",\n        \"week_number\": \"30\",\n        \"content_items\": [\n          {\n            \"title\": \"The Top 5 Mistakes in Demand Generation (and How to Avoid Them)\",\n            \"format\": \"Blog Post\",\n            \"channel\": \"Blog\",\n            \"pillar\": \"Tactics & How-To\",\n            \"theme\": \"Common Pitfalls\",\n            \"target_persona\": \"Demand Gen Specialist\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"List format, with actionable advice.\"\n          },\n          {\n            \"title\": \"Avoiding Costly Demand Gen Blunders\",\n            \"format\": \"LinkedIn Post\",\n            \"channel\": \"LinkedIn\",\n            \"pillar\": \"Tactics & How-To\",\n            \"theme\": \"Common Pitfalls\",\n            \"target_persona\": \"Marketing Manager\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"low\",\n            \"notes\": \"Short version + CTA to blog.\"\n          },\n          {\n            \"title\": \"Inbox Inspiration: Stories of Overcoming Demand Gen Challenges\",\n            \"format\": \"Email Newsletter\",\n            \"channel\": \"Newsletter\",\n            \"pillar\": \"Case Studies & Proof\",\n            \"theme\": \"Customer Success\",\n            \"target_persona\": \"Marketing Leader\",\n            \"buyer_stage\": \"decision\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Success stories and expert quotes.\"\n          }\n        ]\n      },\n      {\n        \"date\": \"2024-07-29\",\n        \"week_number\": \"31\",\n        \"content_items\": [\n          {\n            \"title\": \"Measuring Success: KPIs for Demand Generation\",\n            \"format\": \"Blog Post\",\n            \"channel\": \"Blog\",\n            \"pillar\": \"Measurement & Optimization\",\n            \"theme\": \"Analytics\",\n            \"target_persona\": \"Marketing Operations\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Detailed metrics breakdown.\"\n          },\n          {\n            \"title\": \"Quick Tip: Demand Gen Metrics You Can't Ignore\",\n            \"format\": \"LinkedIn Video\",\n            \"channel\": \"LinkedIn\",\n            \"pillar\": \"Measurement & Optimization\",\n            \"theme\": \"Analytics\",\n            \"target_persona\": \"Demand Gen Specialist\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"60-second video to boost engagement.\"\n          }\n        ]\n      },\n      {\n        \"date\": \"2024-08-05\",\n        \"week_number\": \"32\",\n        \"content_items\": [\n          {\n            \"title\": \"Debunking Demand Gen Myths: What Really Works\",\n            \"format\": \"Blog Post\",\n            \"channel\": \"Blog\",\n            \"pillar\": \"Trends & Insights\",\n            \"theme\": \"Myth Busting\",\n            \"target_persona\": \"Marketing Manager\",\n            \"buyer_stage\": \"awareness\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Address misconceptions and educate audience.\"\n          },\n          {\n            \"title\": \"What\u2019s the Biggest Demand Gen Myth You\u2019ve Heard?\",\n            \"format\": \"LinkedIn Discussion\",\n            \"channel\": \"LinkedIn\",\n            \"pillar\": \"Trends & Insights\",\n            \"theme\": \"Myth Busting\",\n            \"target_persona\": \"Demand Gen Specialist\",\n            \"buyer_stage\": \"awareness\",\n            \"estimated_effort\": \"low\",\n            \"notes\": \"Generate engagement, gather community stories.\"\n          },\n          {\n            \"title\": \"August Demand Gen Pulse: What to Watch This Month\",\n            \"format\": \"Email Newsletter\",\n            \"channel\": \"Newsletter\",\n            \"pillar\": \"Trends & Insights\",\n            \"theme\": \"Industry News\",\n            \"target_persona\": \"Marketing Leader\",\n            \"buyer_stage\": \"awareness\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Preview upcoming trends and events.\"\n          }\n        ]\n      },\n      {\n        \"date\": \"2024-08-12\",\n        \"week_number\": \"33\",\n        \"content_items\": [\n          {\n            \"title\": \"Personalization at Scale: Tactics to Boost Conversions\",\n            \"format\": \"Blog Post\",\n            \"channel\": \"Blog\",\n            \"pillar\": \"Tactics & How-To\",\n            \"theme\": \"Personalization\",\n            \"target_persona\": \"Marketing Manager\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Actionable strategies for personalization.\"\n          },\n          {\n            \"title\": \"Poll: Are You Personalizing Your Demand Gen Outreach?\",\n            \"format\": \"LinkedIn Poll\",\n            \"channel\": \"LinkedIn\",\n            \"pillar\": \"Tactics & How-To\",\n            \"theme\": \"Personalization\",\n            \"target_persona\": \"Demand Gen Specialist\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"low\",\n            \"notes\": \"Gauge audience maturity.\"\n          }\n        ]\n      },\n      {\n        \"date\": \"2024-08-19\",\n        \"week_number\": \"34\",\n        \"content_items\": [\n          {\n            \"title\": \"Building an Integrated Demand Generation Tech Stack\",\n            \"format\": \"Blog Post\",\n            \"channel\": \"Blog\",\n            \"pillar\": \"Measurement & Optimization\",\n            \"theme\": \"Tech Stack\",\n            \"target_persona\": \"Marketing Operations\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Review tools for demand gen ecosystems.\"\n          },\n          {\n            \"title\": \"Demand Gen Stack: What\u2019s in Yours?\",\n            \"format\": \"LinkedIn Post\",\n            \"channel\": \"LinkedIn\",\n            \"pillar\": \"Measurement & Optimization\",\n            \"theme\": \"Tech Stack\",\n            \"target_persona\": \"Demand Gen Specialist\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"low\",\n            \"notes\": \"Encourage peer sharing.\"\n          },\n          {\n            \"title\": \"Tools & Tech: Building Your Best Demand Gen Stack\",\n            \"format\": \"Email Newsletter\",\n            \"channel\": \"Newsletter\",\n            \"pillar\": \"Measurement & Optimization\",\n            \"theme\": \"Tech Stack\",\n            \"target_persona\": \"Marketing Leader\",\n            \"buyer_stage\": \"decision\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Curated list + actionable tips.\"\n          }\n        ]\n      },\n      {\n        \"date\": \"2024-08-26\",\n        \"week_number\": \"35\",\n        \"content_items\": [\n          {\n            \"title\": \"How to Align Sales & Marketing for Demand Generation Success\",\n            \"format\": \"Blog Post\",\n            \"channel\": \"Blog\",\n            \"pillar\": \"Trends & Insights\",\n            \"theme\": \"Alignment\",\n            \"target_persona\": \"Marketing Manager\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"medium\",\n            \"notes\": \"Best practices and real examples.\"\n          },\n          {\n            \"title\": \"Survey: Biggest Roadblocks in Sales/Marketing Alignment?\",\n            \"format\": \"LinkedIn Poll\",\n            \"channel\": \"LinkedIn\",\n            \"pillar\": \"Trends & Insights\",\n            \"theme\": \"Alignment\",\n            \"target_persona\": \"Demand Gen Specialist\",\n            \"buyer_stage\": \"consideration\",\n            \"estimated_effort\": \"low\",\n            \"notes\": \"Promote conversation and blog traffic.\"\n          }\n        ]\n      }\n    ],\n    \"calendar_summary\": {\n      \"total_content_pieces\": \"25\",\n      \"date_range\": \"2024-07-01 to 2024-08-31\",\n      \"pillar_distribution\": {\n        \"Trends & Insights\": 8,\n        \"Tactics & How-To\": 8,\n        \"Case Studies & Proof\": 3,\n        \"Measurement & Optimization\": 6\n      },\n      \"channel_distribution\": {\n        \"Blog\": 9,\n        \"LinkedIn\": 9,\n        \"Newsletter\": 7\n      },\n      \"format_distribution\": {\n        \"Blog Post\": 9,\n        \"LinkedIn Post\": 4,\n        \"LinkedIn Carousel\": 1,\n        \"LinkedIn Poll\": 4,\n        \"LinkedIn Discussion\": 1,\n        \"LinkedIn Video\": 1,\n        \"Email Newsletter\": 7\n      }\n    },\n    \"balance_analysis\": {\n      \"themes_coverage\": \"Themes include trends, how-to/tactics, measurement, tech stack, alignment, personalization, case studies, and industry news, ensuring broad topical distinction.\",\n      \"channel_balance\": \"Blog, LinkedIn, and Newsletter are represented nearly evenly each week, with content cross-promoted but not repeated.\",\n      \"format_variety\": \"Mixes long-form blog posts, visually engaging LinkedIn assets, polls, video, and concise newsletters for strong format diversity.\",\n      \"repetition_check\": \"No topic, title, or format is repeated within a 4-week span; themes are revisited from different angles to avoid repetition.\"\n    },\n    \"recommendations\": [\n      \"Encourage team collaboration for case study and client-success content to maintain credibility.\",\n      \"Monitor engagement metrics by channel to optimize future content mix.\",\n      \"Test new LinkedIn formats (e.g., audio events) in future cycles.\",\n      \"Consider adding interactive newsletter elements for higher engagement.\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Editorial Calendar & Planning Agent\",\n    \"timestamp\": \"2024-06-08T11:22:38Z\"\n  }\n}"
+}

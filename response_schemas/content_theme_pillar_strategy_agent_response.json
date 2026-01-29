@@ -1,0 +1,386 @@
+{
+  "agent_name": "Content Theme & Pillar Strategy Agent",
+  "agent_id": "697b566bc03792e039e5d4b8",
+  "agent_purpose": "assistant",
+  "description": "Defines content pillars and thematic strategies for content campaigns",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "content_pillars": [
+        {
+          "pillar_name": "string",
+          "description": "string",
+          "business_objectives": [
+            "string"
+          ],
+          "target_personas": [
+            "string"
+          ],
+          "key_topics": [
+            "string"
+          ],
+          "priority": "string"
+        }
+      ],
+      "thematic_calendar": {
+        "monthly_themes": [
+          {
+            "month": "string",
+            "theme": "string",
+            "rationale": "string",
+            "associated_pillars": [
+              "string"
+            ],
+            "key_angles": [
+              "string"
+            ]
+          }
+        ],
+        "quarterly_themes": [
+          {
+            "quarter": "string",
+            "theme": "string",
+            "rationale": "string",
+            "strategic_focus": "string"
+          }
+        ]
+      },
+      "pillar_distribution": {
+        "recommended_mix": "string",
+        "rationale": "string"
+      },
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "content_pillars": [
+        {
+          "pillar_name": "Industry Insights & Trends",
+          "description": "Covers emerging trends, news, and in-depth analyses relevant to the sector, helping audiences stay ahead of the curve.",
+          "business_objectives": [
+            "Thought leadership",
+            "Brand awareness",
+            "Lead generation"
+          ],
+          "target_personas": [
+            "Industry professionals",
+            "Decision makers",
+            "Analysts"
+          ],
+          "key_topics": [
+            "Market shifts",
+            "Technology adoption",
+            "Regulatory updates",
+            "Competitor analysis"
+          ],
+          "priority": "high"
+        },
+        {
+          "pillar_name": "Product Education & Value",
+          "description": "Demonstrates core product features, use cases, and the value proposition through tutorials, demos, and customer examples.",
+          "business_objectives": [
+            "Product adoption",
+            "Customer retention",
+            "Lead conversion"
+          ],
+          "target_personas": [
+            "Existing customers",
+            "Prospective buyers",
+            "Technical evaluators"
+          ],
+          "key_topics": [
+            "Feature walkthroughs",
+            "How-to guides",
+            "Case studies",
+            "Product updates"
+          ],
+          "priority": "high"
+        },
+        {
+          "pillar_name": "Customer Success Stories",
+          "description": "Highlights client achievements and testimonials, focusing on how the solution solves real-world challenges.",
+          "business_objectives": [
+            "Brand credibility",
+            "Community building",
+            "Referral growth"
+          ],
+          "target_personas": [
+            "Prospective customers",
+            "Current users",
+            "Industry peers"
+          ],
+          "key_topics": [
+            "Customer interviews",
+            "Problem-solution-impact stories",
+            "Quantifiable outcomes"
+          ],
+          "priority": "medium"
+        },
+        {
+          "pillar_name": "Learning & Development",
+          "description": "Provides educational content, resources, and best practices designed to upskill and empower the audience.",
+          "business_objectives": [
+            "Audience engagement",
+            "Brand trust",
+            "Market differentiation"
+          ],
+          "target_personas": [
+            "Learners",
+            "Professionals seeking growth",
+            "Partners"
+          ],
+          "key_topics": [
+            "Workshops",
+            "Webinars",
+            "E-books",
+            "Skill-building tips"
+          ],
+          "priority": "medium"
+        }
+      ],
+      "thematic_calendar": {
+        "monthly_themes": [
+          {
+            "month": "January",
+            "theme": "Kickstart the Year: Trends and Planning",
+            "rationale": "January is prime for outlining new trends and helping audiences set their strategic priorities.",
+            "associated_pillars": [
+              "Industry Insights & Trends"
+            ],
+            "key_angles": [
+              "2024 trend forecasts",
+              "Annual planning guides",
+              "Emerging regulatory considerations"
+            ]
+          },
+          {
+            "month": "March",
+            "theme": "Customer Success Showcase",
+            "rationale": "Spring is ideal for social proof and inspiring action through real-world success stories.",
+            "associated_pillars": [
+              "Customer Success Stories"
+            ],
+            "key_angles": [
+              "Case study spotlight",
+              "Interview series",
+              "Measurable impact"
+            ]
+          },
+          {
+            "month": "June",
+            "theme": "Midyear Product Deep Dive",
+            "rationale": "June marks a key midyear milestone to educate users on updated features and drive adoption.",
+            "associated_pillars": [
+              "Product Education & Value"
+            ],
+            "key_angles": [
+              "Feature releases",
+              "Customer onboarding",
+              "Best practice tutorials"
+            ]
+          }
+        ],
+        "quarterly_themes": [
+          {
+            "quarter": "Q1",
+            "theme": "Market Outlook & Adaptation",
+            "rationale": "Early-year focus on adjusting to industry changes, solidifying plans, and anticipating disruption.",
+            "strategic_focus": "Drive thought leadership and brand authority by equipping audiences to navigate new challenges."
+          },
+          {
+            "quarter": "Q2",
+            "theme": "Product Mastery & Customer Enablement",
+            "rationale": "Focus on deepening user knowledge, driving engagement, and highlighting product impact.",
+            "strategic_focus": "Accelerate product adoption and customer value realization."
+          }
+        ]
+      },
+      "pillar_distribution": {
+        "recommended_mix": "40% Industry Insights & Trends, 30% Product Education & Value, 20% Customer Success Stories, 10% Learning & Development",
+        "rationale": "This mix emphasizes thought leadership and product differentiation, while also supporting credibility through customer stories and offering educational value."
+      },
+      "recommendations": [
+        "Develop a recurring trend report series for early months to establish authority.",
+        "Schedule interactive product webinars each quarter aligned with feature releases.",
+        "Feature a new client success story monthly to encourage social proof.",
+        "Offer downloadable resources and bite-sized learning content to drive ongoing engagement."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Content Theme & Pillar Strategy Agent",
+      "timestamp": "2024-06-10T16:12:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-29T13:01:57.086163",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "content_pillars": [
+        {
+          "pillar_name": "Industry Insights & Trends",
+          "description": "Covers emerging trends, news, and in-depth analyses relevant to the sector, helping audiences stay ahead of the curve.",
+          "business_objectives": [
+            "Thought leadership",
+            "Brand awareness",
+            "Lead generation"
+          ],
+          "target_personas": [
+            "Industry professionals",
+            "Decision makers",
+            "Analysts"
+          ],
+          "key_topics": [
+            "Market shifts",
+            "Technology adoption",
+            "Regulatory updates",
+            "Competitor analysis"
+          ],
+          "priority": "high"
+        },
+        {
+          "pillar_name": "Product Education & Value",
+          "description": "Demonstrates core product features, use cases, and the value proposition through tutorials, demos, and customer examples.",
+          "business_objectives": [
+            "Product adoption",
+            "Customer retention",
+            "Lead conversion"
+          ],
+          "target_personas": [
+            "Existing customers",
+            "Prospective buyers",
+            "Technical evaluators"
+          ],
+          "key_topics": [
+            "Feature walkthroughs",
+            "How-to guides",
+            "Case studies",
+            "Product updates"
+          ],
+          "priority": "high"
+        },
+        {
+          "pillar_name": "Customer Success Stories",
+          "description": "Highlights client achievements and testimonials, focusing on how the solution solves real-world challenges.",
+          "business_objectives": [
+            "Brand credibility",
+            "Community building",
+            "Referral growth"
+          ],
+          "target_personas": [
+            "Prospective customers",
+            "Current users",
+            "Industry peers"
+          ],
+          "key_topics": [
+            "Customer interviews",
+            "Problem-solution-impact stories",
+            "Quantifiable outcomes"
+          ],
+          "priority": "medium"
+        },
+        {
+          "pillar_name": "Learning & Development",
+          "description": "Provides educational content, resources, and best practices designed to upskill and empower the audience.",
+          "business_objectives": [
+            "Audience engagement",
+            "Brand trust",
+            "Market differentiation"
+          ],
+          "target_personas": [
+            "Learners",
+            "Professionals seeking growth",
+            "Partners"
+          ],
+          "key_topics": [
+            "Workshops",
+            "Webinars",
+            "E-books",
+            "Skill-building tips"
+          ],
+          "priority": "medium"
+        }
+      ],
+      "thematic_calendar": {
+        "monthly_themes": [
+          {
+            "month": "January",
+            "theme": "Kickstart the Year: Trends and Planning",
+            "rationale": "January is prime for outlining new trends and helping audiences set their strategic priorities.",
+            "associated_pillars": [
+              "Industry Insights & Trends"
+            ],
+            "key_angles": [
+              "2024 trend forecasts",
+              "Annual planning guides",
+              "Emerging regulatory considerations"
+            ]
+          },
+          {
+            "month": "March",
+            "theme": "Customer Success Showcase",
+            "rationale": "Spring is ideal for social proof and inspiring action through real-world success stories.",
+            "associated_pillars": [
+              "Customer Success Stories"
+            ],
+            "key_angles": [
+              "Case study spotlight",
+              "Interview series",
+              "Measurable impact"
+            ]
+          },
+          {
+            "month": "June",
+            "theme": "Midyear Product Deep Dive",
+            "rationale": "June marks a key midyear milestone to educate users on updated features and drive adoption.",
+            "associated_pillars": [
+              "Product Education & Value"
+            ],
+            "key_angles": [
+              "Feature releases",
+              "Customer onboarding",
+              "Best practice tutorials"
+            ]
+          }
+        ],
+        "quarterly_themes": [
+          {
+            "quarter": "Q1",
+            "theme": "Market Outlook & Adaptation",
+            "rationale": "Early-year focus on adjusting to industry changes, solidifying plans, and anticipating disruption.",
+            "strategic_focus": "Drive thought leadership and brand authority by equipping audiences to navigate new challenges."
+          },
+          {
+            "quarter": "Q2",
+            "theme": "Product Mastery & Customer Enablement",
+            "rationale": "Focus on deepening user knowledge, driving engagement, and highlighting product impact.",
+            "strategic_focus": "Accelerate product adoption and customer value realization."
+          }
+        ]
+      },
+      "pillar_distribution": {
+        "recommended_mix": "40% Industry Insights & Trends, 30% Product Education & Value, 20% Customer Success Stories, 10% Learning & Development",
+        "rationale": "This mix emphasizes thought leadership and product differentiation, while also supporting credibility through customer stories and offering educational value."
+      },
+      "recommendations": [
+        "Develop a recurring trend report series for early months to establish authority.",
+        "Schedule interactive product webinars each quarter aligned with feature releases.",
+        "Feature a new client success story monthly to encourage social proof.",
+        "Offer downloadable resources and bite-sized learning content to drive ongoing engagement."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Content Theme & Pillar Strategy Agent",
+      "timestamp": "2024-06-10T16:12:00Z"
+    }
+  }
+}

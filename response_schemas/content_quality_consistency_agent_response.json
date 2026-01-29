@@ -1,0 +1,333 @@
+{
+  "agent_name": "Content Quality & Consistency Agent",
+  "agent_id": "697b56d7c03792e039e5d50e",
+  "agent_purpose": "assistant",
+  "description": "Validates content quality and brand consistency across all content",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "quality_validation": {
+        "goals_alignment": {
+          "score": "number",
+          "findings": [
+            "string"
+          ],
+          "improvements": [
+            "string"
+          ]
+        },
+        "theme_consistency": {
+          "score": "number",
+          "findings": [
+            "string"
+          ],
+          "improvements": [
+            "string"
+          ]
+        },
+        "calendar_coherence": {
+          "score": "number",
+          "findings": [
+            "string"
+          ],
+          "improvements": [
+            "string"
+          ]
+        },
+        "brand_tone_consistency": {
+          "score": "number",
+          "findings": [
+            "string"
+          ],
+          "improvements": [
+            "string"
+          ]
+        }
+      },
+      "overall_quality_score": "number",
+      "final_content_plan": {
+        "executive_summary": "string",
+        "strategic_pillars": [
+          "string"
+        ],
+        "key_themes": [
+          "string"
+        ],
+        "channel_strategy": "string",
+        "editorial_approach": "string",
+        "success_metrics": [
+          "string"
+        ]
+      },
+      "quality_assurance_checks": [
+        {
+          "check_name": "string",
+          "status": "string",
+          "details": "string"
+        }
+      ],
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "quality_validation": {
+        "goals_alignment": {
+          "score": 85,
+          "findings": [
+            "Content themes strongly support brand awareness objectives",
+            "Educational content aligns with thought leadership goals",
+            "Engagement tactics support community building objectives"
+          ],
+          "improvements": [
+            "Add more conversion-focused content to support sales goals",
+            "Include specific KPIs tied to each strategic goal"
+          ]
+        },
+        "theme_consistency": {
+          "score": 90,
+          "findings": [
+            "Thematic pillars are clearly defined and distinct",
+            "Content topics demonstrate strong coherence within themes",
+            "Seasonal variations maintain core brand messaging"
+          ],
+          "improvements": [
+            "Ensure monthly theme transitions are smoother",
+            "Add cross-theme content opportunities for broader appeal"
+          ]
+        },
+        "calendar_coherence": {
+          "score": 88,
+          "findings": [
+            "Publishing frequency is consistent across channels",
+            "Content distribution balances evergreen and timely pieces",
+            "Campaign timing aligns with industry events and trends"
+          ],
+          "improvements": [
+            "Optimize posting times based on audience analytics",
+            "Build in more buffer content for unexpected opportunities"
+          ]
+        },
+        "brand_tone_consistency": {
+          "score": 92,
+          "findings": [
+            "Voice remains authentic and recognizable across all content",
+            "Messaging consistently reflects brand values and personality",
+            "Tone adapts appropriately for different platforms while maintaining identity"
+          ],
+          "improvements": [
+            "Create detailed tone guidelines for guest contributors",
+            "Document platform-specific tone variations for reference"
+          ]
+        }
+      },
+      "overall_quality_score": 89,
+      "final_content_plan": {
+        "executive_summary": "This comprehensive content strategy delivers a balanced approach to audience engagement, thought leadership, and brand growth. The plan prioritizes authenticity, consistency, and value delivery across all touchpoints while maintaining flexibility for real-time optimization.",
+        "strategic_pillars": [
+          "Educational Excellence: Position brand as trusted knowledge resource",
+          "Community Connection: Foster meaningful audience relationships",
+          "Innovation Showcase: Highlight unique value propositions",
+          "Authentic Storytelling: Share genuine brand narratives"
+        ],
+        "key_themes": [
+          "Industry insights and trends analysis",
+          "How-to guides and practical tutorials",
+          "Behind-the-scenes and company culture",
+          "Customer success stories and testimonials",
+          "Product updates and feature announcements"
+        ],
+        "channel_strategy": "Multi-channel approach leveraging LinkedIn for B2B thought leadership, Instagram for visual storytelling, blog for long-form SEO content, and email for nurturing existing relationships. Each channel serves distinct but complementary roles in the customer journey.",
+        "editorial_approach": "Content follows a 70-20-10 framework: 70% educational and value-driven content, 20% brand story and culture content, 10% promotional content. Editorial calendar balances planned campaigns with agile content creation for trending topics.",
+        "success_metrics": [
+          "Engagement rate increase of 25% quarter-over-quarter",
+          "Content reach expansion of 40% across all channels",
+          "Lead generation from content up 30%",
+          "Brand sentiment score improvement of 15 points",
+          "Content-driven website traffic growth of 50%"
+        ]
+      },
+      "quality_assurance_checks": [
+        {
+          "check_name": "Strategic Alignment Verification",
+          "status": "pass",
+          "details": "All content pieces map directly to at least one strategic business goal"
+        },
+        {
+          "check_name": "Brand Guidelines Compliance",
+          "status": "pass",
+          "details": "Content adheres to established brand voice, visual identity, and messaging frameworks"
+        },
+        {
+          "check_name": "Channel Optimization",
+          "status": "warning",
+          "details": "Some content could be better optimized for platform-specific best practices"
+        },
+        {
+          "check_name": "Resource Feasibility",
+          "status": "pass",
+          "details": "Content production schedule is achievable with current team capacity"
+        },
+        {
+          "check_name": "Audience Relevance",
+          "status": "pass",
+          "details": "Content topics align with documented audience interests and pain points"
+        },
+        {
+          "check_name": "Competitive Differentiation",
+          "status": "pass",
+          "details": "Content approach offers unique angles not saturated in the market"
+        }
+      ],
+      "recommendations": [
+        "Implement a content performance dashboard to track all success metrics in real-time",
+        "Establish a quarterly content audit process to ensure ongoing quality and relevance",
+        "Create a content repository with templates and guidelines for consistency",
+        "Develop a content amplification strategy to maximize reach of top-performing pieces",
+        "Build relationships with industry influencers for content collaboration opportunities",
+        "Invest in content repurposing workflows to maximize ROI from each piece created",
+        "Schedule monthly strategy reviews to adapt to performance insights and market changes"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Content Quality & Consistency Agent",
+      "timestamp": "2025-01-09T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-29T13:02:48.060297",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "quality_validation": {
+        "goals_alignment": {
+          "score": 85,
+          "findings": [
+            "Content themes strongly support brand awareness objectives",
+            "Educational content aligns with thought leadership goals",
+            "Engagement tactics support community building objectives"
+          ],
+          "improvements": [
+            "Add more conversion-focused content to support sales goals",
+            "Include specific KPIs tied to each strategic goal"
+          ]
+        },
+        "theme_consistency": {
+          "score": 90,
+          "findings": [
+            "Thematic pillars are clearly defined and distinct",
+            "Content topics demonstrate strong coherence within themes",
+            "Seasonal variations maintain core brand messaging"
+          ],
+          "improvements": [
+            "Ensure monthly theme transitions are smoother",
+            "Add cross-theme content opportunities for broader appeal"
+          ]
+        },
+        "calendar_coherence": {
+          "score": 88,
+          "findings": [
+            "Publishing frequency is consistent across channels",
+            "Content distribution balances evergreen and timely pieces",
+            "Campaign timing aligns with industry events and trends"
+          ],
+          "improvements": [
+            "Optimize posting times based on audience analytics",
+            "Build in more buffer content for unexpected opportunities"
+          ]
+        },
+        "brand_tone_consistency": {
+          "score": 92,
+          "findings": [
+            "Voice remains authentic and recognizable across all content",
+            "Messaging consistently reflects brand values and personality",
+            "Tone adapts appropriately for different platforms while maintaining identity"
+          ],
+          "improvements": [
+            "Create detailed tone guidelines for guest contributors",
+            "Document platform-specific tone variations for reference"
+          ]
+        }
+      },
+      "overall_quality_score": 89,
+      "final_content_plan": {
+        "executive_summary": "This comprehensive content strategy delivers a balanced approach to audience engagement, thought leadership, and brand growth. The plan prioritizes authenticity, consistency, and value delivery across all touchpoints while maintaining flexibility for real-time optimization.",
+        "strategic_pillars": [
+          "Educational Excellence: Position brand as trusted knowledge resource",
+          "Community Connection: Foster meaningful audience relationships",
+          "Innovation Showcase: Highlight unique value propositions",
+          "Authentic Storytelling: Share genuine brand narratives"
+        ],
+        "key_themes": [
+          "Industry insights and trends analysis",
+          "How-to guides and practical tutorials",
+          "Behind-the-scenes and company culture",
+          "Customer success stories and testimonials",
+          "Product updates and feature announcements"
+        ],
+        "channel_strategy": "Multi-channel approach leveraging LinkedIn for B2B thought leadership, Instagram for visual storytelling, blog for long-form SEO content, and email for nurturing existing relationships. Each channel serves distinct but complementary roles in the customer journey.",
+        "editorial_approach": "Content follows a 70-20-10 framework: 70% educational and value-driven content, 20% brand story and culture content, 10% promotional content. Editorial calendar balances planned campaigns with agile content creation for trending topics.",
+        "success_metrics": [
+          "Engagement rate increase of 25% quarter-over-quarter",
+          "Content reach expansion of 40% across all channels",
+          "Lead generation from content up 30%",
+          "Brand sentiment score improvement of 15 points",
+          "Content-driven website traffic growth of 50%"
+        ]
+      },
+      "quality_assurance_checks": [
+        {
+          "check_name": "Strategic Alignment Verification",
+          "status": "pass",
+          "details": "All content pieces map directly to at least one strategic business goal"
+        },
+        {
+          "check_name": "Brand Guidelines Compliance",
+          "status": "pass",
+          "details": "Content adheres to established brand voice, visual identity, and messaging frameworks"
+        },
+        {
+          "check_name": "Channel Optimization",
+          "status": "warning",
+          "details": "Some content could be better optimized for platform-specific best practices"
+        },
+        {
+          "check_name": "Resource Feasibility",
+          "status": "pass",
+          "details": "Content production schedule is achievable with current team capacity"
+        },
+        {
+          "check_name": "Audience Relevance",
+          "status": "pass",
+          "details": "Content topics align with documented audience interests and pain points"
+        },
+        {
+          "check_name": "Competitive Differentiation",
+          "status": "pass",
+          "details": "Content approach offers unique angles not saturated in the market"
+        }
+      ],
+      "recommendations": [
+        "Implement a content performance dashboard to track all success metrics in real-time",
+        "Establish a quarterly content audit process to ensure ongoing quality and relevance",
+        "Create a content repository with templates and guidelines for consistency",
+        "Develop a content amplification strategy to maximize reach of top-performing pieces",
+        "Build relationships with industry influencers for content collaboration opportunities",
+        "Invest in content repurposing workflows to maximize ROI from each piece created",
+        "Schedule monthly strategy reviews to adapt to performance insights and market changes"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Content Quality & Consistency Agent",
+      "timestamp": "2025-01-09T12:00:00Z"
+    }
+  }
+}

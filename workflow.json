@@ -1,0 +1,140 @@
+{
+  "workflow_name": "Content Strategy Orchestrator Workflow",
+  "workflow_pattern": "manager-subagent",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Business Goals & Audience Context",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Content Strategy Orchestrator",
+      "nodeCategory": "agent",
+      "agent_id": "697b5703c03792e039e5d526",
+      "agent_name": "Content Strategy Orchestrator",
+      "agent_type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "position": { "x": 400, "y": 200 }
+    },
+    {
+      "id": "audience_agent",
+      "type": "Agent",
+      "label": "Audience & Persona Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697b564523e56dc88c201893",
+      "agent_name": "Audience & Persona Research Agent",
+      "agent_type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "position": { "x": 700, "y": 50 }
+    },
+    {
+      "id": "theme_agent",
+      "type": "Agent",
+      "label": "Content Theme & Pillar Strategy Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697b566bc03792e039e5d4b8",
+      "agent_name": "Content Theme & Pillar Strategy Agent",
+      "agent_type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "position": { "x": 700, "y": 150 }
+    },
+    {
+      "id": "channel_agent",
+      "type": "Agent",
+      "label": "Channel & Format Planning Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697b568dc03792e039e5d4d6",
+      "agent_name": "Channel & Format Planning Agent",
+      "agent_type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "position": { "x": 700, "y": 250 }
+    },
+    {
+      "id": "calendar_agent",
+      "type": "Agent",
+      "label": "Editorial Calendar & Planning Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697b56b923e56dc88c2018eb",
+      "agent_name": "Editorial Calendar & Planning Agent",
+      "agent_type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "position": { "x": 700, "y": 350 }
+    },
+    {
+      "id": "quality_agent",
+      "type": "Agent",
+      "label": "Content Quality & Consistency Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697b56d7c03792e039e5d50e",
+      "agent_name": "Content Quality & Consistency Agent",
+      "agent_type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "position": { "x": 700, "y": 450 }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Actionable Content Strategy Plan",
+      "nodeCategory": "end",
+      "position": { "x": 1000, "y": 250 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "audience_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "theme_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "channel_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "calendar_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "quality_agent"
+    },
+    {
+      "source": "audience_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "theme_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "channel_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "calendar_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "quality_agent",
+      "target": "output_node"
+    }
+  ],
+  "created_at": "2026-01-29T00:00:00Z",
+  "last_updated": "2026-01-29T00:00:00Z"
+}
